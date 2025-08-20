@@ -9,11 +9,6 @@
 - Land Transaction Type, Jito, Zero Slot, NOZOMI etc
 - Rust is 10x faster than TypeScript
 
-## Contact me on Telegram to build your own trading bots
-<a href="https://t.me/cashblaze129" target="_blank">
-  <img src="https://img.shields.io/badge/Telegram-@Contact_Me-0088cc?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Support" />
-</a>
-
 ## 🏗️ Architecture
 
 ### Version 1 - Foundation Monitoring Architecture (All Bots Start Here)
