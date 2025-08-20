@@ -1,4 +1,4 @@
-# BonkFun Trading  Using Rust
+# BonkFun SNIFFER  Using Rust
 
 - **🎯 Version 1 - Bonkfun Sniper bot using Rust on 0 blocks (if you want in the same block or 1 block, kindly inform me)**
 - **🚀 Copy Trading, Bundler, Sniper Bot, ( Laser Stream,  )**
